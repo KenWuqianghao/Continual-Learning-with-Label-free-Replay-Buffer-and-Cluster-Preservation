@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+features/
+data/
+tmp_feat/
+prototype_incremental_ot/data/
+prototype_incremental_ot/embeddings/
+prototype_incremental_ot/memory/
+prototype_incremental_ot/models/*.pt
+prototype_incremental_ot/models/*.json
+incremental_lrcp/data/
+incremental_lrcp/embeddings/
+incremental_lrcp/*.pt

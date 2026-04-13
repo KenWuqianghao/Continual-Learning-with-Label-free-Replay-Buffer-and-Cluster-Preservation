@@ -1,0 +1,56 @@
+[
+  {
+    "stage": "initial_two_classes",
+    "seen_count": 2,
+    "overall_acc_seen": 100.0,
+    "wall_clock_s": 0.9529070419957861
+  },
+  {
+    "stage": "after_add_2",
+    "seen_count": 3,
+    "overall_acc_seen": 97.00000286102295,
+    "wall_clock_s": 1.9118317920074333
+  },
+  {
+    "stage": "after_add_3",
+    "seen_count": 4,
+    "overall_acc_seen": 92.00000166893005,
+    "wall_clock_s": 1.1073494169977494
+  },
+  {
+    "stage": "after_add_4",
+    "seen_count": 5,
+    "overall_acc_seen": 74.19999837875366,
+    "wall_clock_s": 1.105974582998897
+  },
+  {
+    "stage": "after_add_5",
+    "seen_count": 6,
+    "overall_acc_seen": 69.66666579246521,
+    "wall_clock_s": 1.0172779999993509
+  },
+  {
+    "stage": "after_add_6",
+    "seen_count": 7,
+    "overall_acc_seen": 66.57142639160156,
+    "wall_clock_s": 1.1929194580006879
+  },
+  {
+    "stage": "after_add_7",
+    "seen_count": 8,
+    "overall_acc_seen": 60.750001668930054,
+    "wall_clock_s": 1.1336287500016624
+  },
+  {
+    "stage": "after_add_8",
+    "seen_count": 9,
+    "overall_acc_seen": 57.555556297302246,
+    "wall_clock_s": 1.2168792500015115
+  },
+  {
+    "stage": "after_add_9",
+    "seen_count": 10,
+    "overall_acc_seen": 56.00000023841858,
+    "wall_clock_s": 1.3757877910102252
+  }
+]

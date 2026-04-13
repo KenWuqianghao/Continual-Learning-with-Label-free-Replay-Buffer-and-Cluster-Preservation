@@ -1,0 +1,596 @@
+[
+  {
+    "stage": "initial_two_classes",
+    "seen_count": 2,
+    "overall_acc_seen": 100.0,
+    "wall_clock_s": 1.3893274160072906
+  },
+  {
+    "stage": "after_add_2",
+    "seen_count": 3,
+    "overall_acc_seen": 98.00000190734863,
+    "wall_clock_s": 0.6449227090051863
+  },
+  {
+    "stage": "after_add_3",
+    "seen_count": 4,
+    "overall_acc_seen": 96.49999737739563,
+    "wall_clock_s": 0.6678607079957146
+  },
+  {
+    "stage": "after_add_4",
+    "seen_count": 5,
+    "overall_acc_seen": 84.79999899864197,
+    "wall_clock_s": 0.509492458004388
+  },
+  {
+    "stage": "after_add_5",
+    "seen_count": 6,
+    "overall_acc_seen": 85.16666889190674,
+    "wall_clock_s": 0.5407481250003912
+  },
+  {
+    "stage": "after_add_6",
+    "seen_count": 7,
+    "overall_acc_seen": 84.85714197158813,
+    "wall_clock_s": 0.6452498750004452
+  },
+  {
+    "stage": "after_add_7",
+    "seen_count": 8,
+    "overall_acc_seen": 80.50000071525574,
+    "wall_clock_s": 0.8466333329997724
+  },
+  {
+    "stage": "after_add_8",
+    "seen_count": 9,
+    "overall_acc_seen": 82.44444727897644,
+    "wall_clock_s": 7.066316875003395
+  },
+  {
+    "stage": "after_add_9",
+    "seen_count": 10,
+    "overall_acc_seen": 83.79999995231628,
+    "wall_clock_s": 2.4422384169884026
+  },
+  {
+    "stage": "after_add_10",
+    "seen_count": 11,
+    "overall_acc_seen": 83.36363434791565,
+    "wall_clock_s": 1.3588114579906687
+  },
+  {
+    "stage": "after_add_11",
+    "seen_count": 12,
+    "overall_acc_seen": 78.50000262260437,
+    "wall_clock_s": 1.1325471669988474
+  },
+  {
+    "stage": "after_add_12",
+    "seen_count": 13,
+    "overall_acc_seen": 78.84615659713745,
+    "wall_clock_s": 0.9338666669937083
+  },
+  {
+    "stage": "after_add_13",
+    "seen_count": 14,
+    "overall_acc_seen": 79.78571653366089,
+    "wall_clock_s": 1.0139902920054737
+  },
+  {
+    "stage": "after_add_14",
+    "seen_count": 15,
+    "overall_acc_seen": 78.4666657447815,
+    "wall_clock_s": 0.9347383330023149
+  },
+  {
+    "stage": "after_add_15",
+    "seen_count": 16,
+    "overall_acc_seen": 78.125,
+    "wall_clock_s": 0.8073560420016292
+  },
+  {
+    "stage": "after_add_16",
+    "seen_count": 17,
+    "overall_acc_seen": 77.64706015586853,
+    "wall_clock_s": 0.725329499997315
+  },
+  {
+    "stage": "after_add_17",
+    "seen_count": 18,
+    "overall_acc_seen": 78.16666960716248,
+    "wall_clock_s": 0.8959780420118477
+  },
+  {
+    "stage": "after_add_18",
+    "seen_count": 19,
+    "overall_acc_seen": 74.6842086315155,
+    "wall_clock_s": 1.0233199159993092
+  },
+  {
+    "stage": "after_add_19",
+    "seen_count": 20,
+    "overall_acc_seen": 72.89999723434448,
+    "wall_clock_s": 0.9403775000100723
+  },
+  {
+    "stage": "after_add_20",
+    "seen_count": 21,
+    "overall_acc_seen": 72.80952334403992,
+    "wall_clock_s": 0.863359709008364
+  },
+  {
+    "stage": "after_add_21",
+    "seen_count": 22,
+    "overall_acc_seen": 73.2272744178772,
+    "wall_clock_s": 0.9981876660021953
+  },
+  {
+    "stage": "after_add_22",
+    "seen_count": 23,
+    "overall_acc_seen": 73.43478202819824,
+    "wall_clock_s": 1.0228269579965854
+  },
+  {
+    "stage": "after_add_23",
+    "seen_count": 24,
+    "overall_acc_seen": 74.04166460037231,
+    "wall_clock_s": 1.0485216659872094
+  },
+  {
+    "stage": "after_add_24",
+    "seen_count": 25,
+    "overall_acc_seen": 73.55999946594238,
+    "wall_clock_s": 1.067419125000015
+  },
+  {
+    "stage": "after_add_25",
+    "seen_count": 26,
+    "overall_acc_seen": 72.46153950691223,
+    "wall_clock_s": 0.983602249994874
+  },
+  {
+    "stage": "after_add_26",
+    "seen_count": 27,
+    "overall_acc_seen": 71.81481719017029,
+    "wall_clock_s": 1.090663916998892
+  },
+  {
+    "stage": "after_add_27",
+    "seen_count": 28,
+    "overall_acc_seen": 70.46428322792053,
+    "wall_clock_s": 1.265688165993197
+  },
+  {
+    "stage": "after_add_28",
+    "seen_count": 29,
+    "overall_acc_seen": 70.37931084632874,
+    "wall_clock_s": 1.2436288339958992
+  },
+  {
+    "stage": "after_add_29",
+    "seen_count": 30,
+    "overall_acc_seen": 69.90000009536743,
+    "wall_clock_s": 1.20117908300017
+  },
+  {
+    "stage": "after_add_30",
+    "seen_count": 31,
+    "overall_acc_seen": 69.9999988079071,
+    "wall_clock_s": 1.1126915000058943
+  },
+  {
+    "stage": "after_add_31",
+    "seen_count": 32,
+    "overall_acc_seen": 69.62500214576721,
+    "wall_clock_s": 1.2157964590005577
+  },
+  {
+    "stage": "after_add_32",
+    "seen_count": 33,
+    "overall_acc_seen": 68.69696974754333,
+    "wall_clock_s": 1.1786210420104908
+  },
+  {
+    "stage": "after_add_33",
+    "seen_count": 34,
+    "overall_acc_seen": 68.08823347091675,
+    "wall_clock_s": 1.3164949170022737
+  },
+  {
+    "stage": "after_add_34",
+    "seen_count": 35,
+    "overall_acc_seen": 67.94285774230957,
+    "wall_clock_s": 1.276439000008395
+  },
+  {
+    "stage": "after_add_35",
+    "seen_count": 36,
+    "overall_acc_seen": 66.44444465637207,
+    "wall_clock_s": 1.2369906250096392
+  },
+  {
+    "stage": "after_add_36",
+    "seen_count": 37,
+    "overall_acc_seen": 66.64865016937256,
+    "wall_clock_s": 1.2984563750069356
+  },
+  {
+    "stage": "after_add_37",
+    "seen_count": 38,
+    "overall_acc_seen": 66.42104983329773,
+    "wall_clock_s": 1.3644569580064854
+  },
+  {
+    "stage": "after_add_38",
+    "seen_count": 39,
+    "overall_acc_seen": 66.15384817123413,
+    "wall_clock_s": 1.410411375007243
+  },
+  {
+    "stage": "after_add_39",
+    "seen_count": 40,
+    "overall_acc_seen": 66.52500033378601,
+    "wall_clock_s": 1.3658947090007132
+  },
+  {
+    "stage": "after_add_40",
+    "seen_count": 41,
+    "overall_acc_seen": 66.12195372581482,
+    "wall_clock_s": 1.296548290993087
+  },
+  {
+    "stage": "after_add_41",
+    "seen_count": 42,
+    "overall_acc_seen": 66.28571152687073,
+    "wall_clock_s": 1.4845282089954708
+  },
+  {
+    "stage": "after_add_42",
+    "seen_count": 43,
+    "overall_acc_seen": 65.72092771530151,
+    "wall_clock_s": 1.467466832997161
+  },
+  {
+    "stage": "after_add_43",
+    "seen_count": 44,
+    "overall_acc_seen": 65.34090638160706,
+    "wall_clock_s": 1.6170979589951457
+  },
+  {
+    "stage": "after_add_44",
+    "seen_count": 45,
+    "overall_acc_seen": 64.11111354827881,
+    "wall_clock_s": 1.6031603330047801
+  },
+  {
+    "stage": "after_add_45",
+    "seen_count": 46,
+    "overall_acc_seen": 61.34782433509827,
+    "wall_clock_s": 1.5891697500046575
+  },
+  {
+    "stage": "after_add_46",
+    "seen_count": 47,
+    "overall_acc_seen": 60.680848360061646,
+    "wall_clock_s": 1.684306999988621
+  },
+  {
+    "stage": "after_add_47",
+    "seen_count": 48,
+    "overall_acc_seen": 60.41666865348816,
+    "wall_clock_s": 1.7539234169962583
+  },
+  {
+    "stage": "after_add_48",
+    "seen_count": 49,
+    "overall_acc_seen": 60.71428656578064,
+    "wall_clock_s": 1.5770014169975184
+  },
+  {
+    "stage": "after_add_49",
+    "seen_count": 50,
+    "overall_acc_seen": 61.159998178482056,
+    "wall_clock_s": 1.868776709001395
+  },
+  {
+    "stage": "after_add_50",
+    "seen_count": 51,
+    "overall_acc_seen": 59.52941179275513,
+    "wall_clock_s": 1.6203646670037415
+  },
+  {
+    "stage": "after_add_51",
+    "seen_count": 52,
+    "overall_acc_seen": 59.48076844215393,
+    "wall_clock_s": 1.8306681670073885
+  },
+  {
+    "stage": "after_add_52",
+    "seen_count": 53,
+    "overall_acc_seen": 58.43396186828613,
+    "wall_clock_s": 1.7987410420028027
+  },
+  {
+    "stage": "after_add_53",
+    "seen_count": 54,
+    "overall_acc_seen": 58.79629850387573,
+    "wall_clock_s": 2.003931291998015
+  },
+  {
+    "stage": "after_add_54",
+    "seen_count": 55,
+    "overall_acc_seen": 58.981817960739136,
+    "wall_clock_s": 1.8559697499877075
+  },
+  {
+    "stage": "after_add_55",
+    "seen_count": 56,
+    "overall_acc_seen": 57.749998569488525,
+    "wall_clock_s": 1.8622539580101147
+  },
+  {
+    "stage": "after_add_56",
+    "seen_count": 57,
+    "overall_acc_seen": 57.96491503715515,
+    "wall_clock_s": 2.055418832998839
+  },
+  {
+    "stage": "after_add_57",
+    "seen_count": 58,
+    "overall_acc_seen": 58.120691776275635,
+    "wall_clock_s": 1.9844560839992482
+  },
+  {
+    "stage": "after_add_58",
+    "seen_count": 59,
+    "overall_acc_seen": 58.322036266326904,
+    "wall_clock_s": 2.032896124990657
+  },
+  {
+    "stage": "after_add_59",
+    "seen_count": 60,
+    "overall_acc_seen": 57.38333463668823,
+    "wall_clock_s": 2.2242007500026375
+  },
+  {
+    "stage": "after_add_60",
+    "seen_count": 61,
+    "overall_acc_seen": 57.37704634666443,
+    "wall_clock_s": 2.088363833987387
+  },
+  {
+    "stage": "after_add_61",
+    "seen_count": 62,
+    "overall_acc_seen": 57.516127824783325,
+    "wall_clock_s": 2.260628000003635
+  },
+  {
+    "stage": "after_add_62",
+    "seen_count": 63,
+    "overall_acc_seen": 57.825398445129395,
+    "wall_clock_s": 2.3167522919975454
+  },
+  {
+    "stage": "after_add_63",
+    "seen_count": 64,
+    "overall_acc_seen": 57.53124952316284,
+    "wall_clock_s": 2.205031957986648
+  },
+  {
+    "stage": "after_add_64",
+    "seen_count": 65,
+    "overall_acc_seen": 57.12307691574097,
+    "wall_clock_s": 2.179112208003062
+  },
+  {
+    "stage": "after_add_65",
+    "seen_count": 66,
+    "overall_acc_seen": 56.4242422580719,
+    "wall_clock_s": 2.7194070830009878
+  },
+  {
+    "stage": "after_add_66",
+    "seen_count": 67,
+    "overall_acc_seen": 56.04477524757385,
+    "wall_clock_s": 2.3660292499989737
+  },
+  {
+    "stage": "after_add_67",
+    "seen_count": 68,
+    "overall_acc_seen": 55.91176748275757,
+    "wall_clock_s": 2.4497292500018375
+  },
+  {
+    "stage": "after_add_68",
+    "seen_count": 69,
+    "overall_acc_seen": 56.217390298843384,
+    "wall_clock_s": 2.216293958001188
+  },
+  {
+    "stage": "after_add_69",
+    "seen_count": 70,
+    "overall_acc_seen": 56.07143044471741,
+    "wall_clock_s": 2.274727874988457
+  },
+  {
+    "stage": "after_add_70",
+    "seen_count": 71,
+    "overall_acc_seen": 56.225353479385376,
+    "wall_clock_s": 2.2455525420082267
+  },
+  {
+    "stage": "after_add_71",
+    "seen_count": 72,
+    "overall_acc_seen": 56.09722137451172,
+    "wall_clock_s": 2.492053167006816
+  },
+  {
+    "stage": "after_add_72",
+    "seen_count": 73,
+    "overall_acc_seen": 55.424660444259644,
+    "wall_clock_s": 2.2760764580016257
+  },
+  {
+    "stage": "after_add_73",
+    "seen_count": 74,
+    "overall_acc_seen": 55.0540566444397,
+    "wall_clock_s": 2.3219451250042766
+  },
+  {
+    "stage": "after_add_74",
+    "seen_count": 75,
+    "overall_acc_seen": 54.60000038146973,
+    "wall_clock_s": 2.3847978340054397
+  },
+  {
+    "stage": "after_add_75",
+    "seen_count": 76,
+    "overall_acc_seen": 54.3684184551239,
+    "wall_clock_s": 2.571684374997858
+  },
+  {
+    "stage": "after_add_76",
+    "seen_count": 77,
+    "overall_acc_seen": 54.45454716682434,
+    "wall_clock_s": 2.6475880409998354
+  },
+  {
+    "stage": "after_add_77",
+    "seen_count": 78,
+    "overall_acc_seen": 54.48718070983887,
+    "wall_clock_s": 2.319669165997766
+  },
+  {
+    "stage": "after_add_78",
+    "seen_count": 79,
+    "overall_acc_seen": 54.6329140663147,
+    "wall_clock_s": 2.348069667001255
+  },
+  {
+    "stage": "after_add_79",
+    "seen_count": 80,
+    "overall_acc_seen": 54.487502574920654,
+    "wall_clock_s": 2.562912957990193
+  },
+  {
+    "stage": "after_add_80",
+    "seen_count": 81,
+    "overall_acc_seen": 53.77777814865112,
+    "wall_clock_s": 2.270216790988343
+  },
+  {
+    "stage": "after_add_81",
+    "seen_count": 82,
+    "overall_acc_seen": 53.731709718704224,
+    "wall_clock_s": 2.302097167004831
+  },
+  {
+    "stage": "after_add_82",
+    "seen_count": 83,
+    "overall_acc_seen": 54.21686768531799,
+    "wall_clock_s": 2.3155809580057394
+  },
+  {
+    "stage": "after_add_83",
+    "seen_count": 84,
+    "overall_acc_seen": 54.28571701049805,
+    "wall_clock_s": 2.432620459003374
+  },
+  {
+    "stage": "after_add_84",
+    "seen_count": 85,
+    "overall_acc_seen": 54.04706001281738,
+    "wall_clock_s": 2.404840332994354
+  },
+  {
+    "stage": "after_add_85",
+    "seen_count": 86,
+    "overall_acc_seen": 54.15116548538208,
+    "wall_clock_s": 2.320319083999493
+  },
+  {
+    "stage": "after_add_86",
+    "seen_count": 87,
+    "overall_acc_seen": 54.333335161209106,
+    "wall_clock_s": 2.675724041997455
+  },
+  {
+    "stage": "after_add_87",
+    "seen_count": 88,
+    "overall_acc_seen": 54.38636541366577,
+    "wall_clock_s": 2.9637067910080077
+  },
+  {
+    "stage": "after_add_88",
+    "seen_count": 89,
+    "overall_acc_seen": 54.19101119041443,
+    "wall_clock_s": 2.931854624999687
+  },
+  {
+    "stage": "after_add_89",
+    "seen_count": 90,
+    "overall_acc_seen": 54.21110987663269,
+    "wall_clock_s": 2.560167209012434
+  },
+  {
+    "stage": "after_add_90",
+    "seen_count": 91,
+    "overall_acc_seen": 54.10988926887512,
+    "wall_clock_s": 2.5230245840066345
+  },
+  {
+    "stage": "after_add_91",
+    "seen_count": 92,
+    "overall_acc_seen": 54.00000214576721,
+    "wall_clock_s": 2.5971022080047987
+  },
+  {
+    "stage": "after_add_92",
+    "seen_count": 93,
+    "overall_acc_seen": 53.96774411201477,
+    "wall_clock_s": 2.5806147499970393
+  },
+  {
+    "stage": "after_add_93",
+    "seen_count": 94,
+    "overall_acc_seen": 53.76595854759216,
+    "wall_clock_s": 2.8658574590081116
+  },
+  {
+    "stage": "after_add_94",
+    "seen_count": 95,
+    "overall_acc_seen": 53.87368202209473,
+    "wall_clock_s": 2.952487208007369
+  },
+  {
+    "stage": "after_add_95",
+    "seen_count": 96,
+    "overall_acc_seen": 53.65625023841858,
+    "wall_clock_s": 2.6202602080011275
+  },
+  {
+    "stage": "after_add_96",
+    "seen_count": 97,
+    "overall_acc_seen": 53.40206027030945,
+    "wall_clock_s": 2.66230212499795
+  },
+  {
+    "stage": "after_add_97",
+    "seen_count": 98,
+    "overall_acc_seen": 53.33673357963562,
+    "wall_clock_s": 2.574665666994406
+  },
+  {
+    "stage": "after_add_98",
+    "seen_count": 99,
+    "overall_acc_seen": 53.01010012626648,
+    "wall_clock_s": 2.7224950829986483
+  },
+  {
+    "stage": "after_add_99",
+    "seen_count": 100,
+    "overall_acc_seen": 52.99000144004822,
+    "wall_clock_s": 2.6324031660042237
+  }
+]
